@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/Metodos-De-Ordenacao.iml" filepath="$PROJECT_DIR$/.idea/Metodos-De-Ordenacao.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TrabalhoArq/TrabalhoArq.iml" filepath="$PROJECT_DIR$/TrabalhoArq/TrabalhoArq.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TrabalhoPO/TrabalhoPO.iml" filepath="$PROJECT_DIR$/TrabalhoPO/TrabalhoPO.iml" />
+    </modules>
+  </component>
+</project>
